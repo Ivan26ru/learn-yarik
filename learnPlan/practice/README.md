@@ -21,7 +21,6 @@
 |---|--------------------------------------------------|--------------------------------------------------|
 | 1 | [Охота на баги](01-bugs/README.md)               | [lessons/01-bugs](../lessons/01-bugs/README.md)   |
 | 2 | [Свои классы](02-encapsulation/README.md)        | [lessons/02-encapsulation](../lessons/02-encapsulation/README.md) |
-| 3 | [Вёрстка под телефон](03-mobile/README.md)       | [lessons/03-mobile](../lessons/03-mobile/README.md) |
 | 4 | [Задачки на циклы](04-loops/README.md)           | [lessons/04-loops](../lessons/04-loops/README.md) |
 | 5 | [Сессии и файлы](05-sessions/README.md)          | [lessons/05-sessions](../lessons/05-sessions/README.md) |
 | 6 | [Порядок и защита](06-crud/README.md)            | [lessons/06-crud](../lessons/06-crud/README.md)   |
