@@ -56,3 +56,4 @@ $friends = [
 {
     echo $friend.PHP_EOL;
 }
+//var_dump($countries);
