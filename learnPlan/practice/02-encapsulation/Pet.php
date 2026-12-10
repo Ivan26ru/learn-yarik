@@ -39,3 +39,4 @@ $Tamagotchi = new Pet('Туча ', 1 , 7);
 echo $Tamagotchi->getTamagotchi();
  $Tamagotchi->upgredeHunger(2);
 
+//df
